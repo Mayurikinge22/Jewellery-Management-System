@@ -22,14 +22,14 @@ Attractive and user-friendly Home Page.
 6. Organized product categories.
 7. Simple and clean layout.
    
-### Technologies 
+### Technologies Used
 
-Front-End Design  : HTML, CSS, JS, BOOTSTRAP
-Back-End Database : PYTHON + DJANGO
-Operating System  : Windows XP, Vista, Windows 7
-IDE/Editor        : VS Code
-Web Browser       : Chrome, Firefox, Edge
-Database          : SQLITE3
+1. Front-End Design  : HTML, CSS, JS, BOOTSTRAP
+2. Back-End Database : PYTHON + DJANGO
+3. Operating System  : Windows XP, Vista, Windows 7
+4. IDE/Editor        : VS Code
+5. Web Browser       : Chrome, Firefox, Edge
+6. Database          : SQLITE3
 
 ### A. Admin Users Can
 1. Manage Category (Add, Update, Filter and Delete)
