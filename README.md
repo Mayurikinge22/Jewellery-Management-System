@@ -1,15 +1,35 @@
 <<<<<<< HEAD
+# Jewellery-Management-System
+A Jewellery Website developed using Python, Django, HTML, CSS, JavaScript, and Bootstrap. It provides a user-friendly interface to explore jewellery collections and view different jewellery designs.
+>>>>>>> 1b45676791157b14c6d4c26e6748bb7a71e87bf7
+
 # Django Simple E-Commerce Website with Payment
 This is a simple e-commerce website built with Django (Python) and PayPal is added as payment processor.
 
 I've made this as a "Jewelry Shop" website but you can make any website you like.
 
-
-
-
 And if you like this project then ADD a STAR ⭐️  to this project 👆
 
 ## Features of this Project
+
+Attractive and user-friendly Home Page.
+
+1. Beautiful jewellery product display.
+2. Easy website navigation.
+3. Responsive web design.
+4. Product images and details.
+5. User-friendly interface.
+6. Organized product categories.
+7. Simple and clean layout.
+   
+### Technologies 
+
+Front-End Design  : HTML, CSS, JS, BOOTSTRAP
+Back-End Database : PYTHON + DJANGO
+Operating System  : Windows XP, Vista, Windows 7
+IDE/Editor        : VS Code
+Web Browser       : Chrome, Firefox, Edge
+Database          : SQLITE3
 
 ### A. Admin Users Can
 1. Manage Category (Add, Update, Filter and Delete)
@@ -136,9 +156,3 @@ Then Add Email, Username and Password
 
 
 
-
-
-=======
-# Jewellery-Management-System
-A Jewellery Website developed using Python, Django, HTML, CSS, JavaScript, and Bootstrap. It provides a user-friendly interface to explore jewellery collections and view different jewellery designs.
->>>>>>> 1b45676791157b14c6d4c26e6748bb7a71e87bf7
