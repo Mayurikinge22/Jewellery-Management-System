@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Django Simple E-Commerce Website with Payment
 This is a simple e-commerce website built with Django (Python) and PayPal is added as payment processor.
 
@@ -148,7 +149,9 @@ Then Add Email, Username and Password
 
 
 
-## For Sponsor or Projects Enquiry
-1. Email - hi@vijaythapa.com
-2. LinkedIn - [vijaythapa](https://www.linkedin.com/in/vijaythapa "Vijay Thapa on LinkedIn")
 
+
+=======
+# Jewellery-Management-System
+A Jewellery Website developed using Python, Django, HTML, CSS, JavaScript, and Bootstrap. It provides a user-friendly interface to explore jewellery collections and view different jewellery designs.
+>>>>>>> 1b45676791157b14c6d4c26e6748bb7a71e87bf7
